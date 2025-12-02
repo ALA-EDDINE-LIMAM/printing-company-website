@@ -1,0 +1,41 @@
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-image {
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.logo-title {
+    font-weight: 700;
+    color: #1a365d;
+}
+
+.logo-subtitle {
+    font-size: 0.7em;
+    color: #10b981;
+    font-weight: 500;
+}
+
+/* Version claire pour header/footer sombre */
+.logo-light .logo-title {
+    color: white;
+}
+
+.logo-light .logo-subtitle {
+    color: #10b981;
+}
+
+@media (max-width: 768px) {
+    .logo-text {
+        display: none;
+    }
+}

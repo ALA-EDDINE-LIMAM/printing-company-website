@@ -1,0 +1,6 @@
+del src\components\common\Button.test.tsx
+del src\components\common\Card.test.tsx
+del src\components\home\Hero.test.tsx
+del src\utils\index.test.ts
+del jest.config.js
+del setupTests.ts
